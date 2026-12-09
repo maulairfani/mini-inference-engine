@@ -1,11 +1,6 @@
-# mini-inference-engine
+# Inference Engine
 
-A minimal inference engine built from scratch, for learning and experimentation.
+A small LLM inference engine built from scratch for learning.
+The goal is to understand how engines like vLLM work by building one, not by using one.
 
-## Roadmap
-
-- [ ] Model loading (weights + config)
-- [ ] Tokenizer
-- [ ] Forward pass (attention, MLP, norms)
-- [ ] Sampling / token-by-token generation
-- [ ] Benchmarking and tests
+Built and tested on an NVIDIA RTX 3050 Laptop GPU (4 GB VRAM, 35 W).
