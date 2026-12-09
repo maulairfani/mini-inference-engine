@@ -1,6 +1,5 @@
-# Inference Engine
+# mini-inference-engine 🔥
 
-A small LLM inference engine built from scratch for learning.
-The goal is to understand how engines like vLLM work by building one, not by using one.
-
-Built and tested on an NVIDIA RTX 3050 Laptop GPU (4 GB VRAM, 35 W).
+Bikin LLM inference engine sendiri dari nol, buat belajar.
+Nggak pakai vLLM atau TGI, nggak ada jalan pintas. Kita bangun, bukan cuma pakai.
+Jalan di NVIDIA RTX 3050 Laptop GPU (4 GB VRAM, 35 W). Spek kentang, mental H100 💪
