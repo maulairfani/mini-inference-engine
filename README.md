@@ -1,4 +1,4 @@
-# mini-inference-engine 🔥
+# Inference Engine 🔥
 
 Bikin LLM inference engine sendiri dari nol, buat belajar.
 Nggak pakai vLLM atau TGI, nggak ada jalan pintas. Kita bangun, bukan cuma pakai.
